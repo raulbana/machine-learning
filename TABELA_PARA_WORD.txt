@@ -1,0 +1,190 @@
+================================================================================
+           TABELA DE INDICADORES DE DIAGNÓSTICO
+         (Para inclusão no documento Word/PDF)
+================================================================================
+
+COPIE E COLE A TABELA ABAIXO NO SEU DOCUMENTO:
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+                    TABELA 1 - INDICADORES DE DIAGNÓSTICO
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+┌────────────────────────────────────────────────────────────────────────────┐
+│  Métrica  │   Treino    │    Teste    │  Diferença (%)  │  Interpretação  │
+├───────────┼─────────────┼─────────────┼─────────────────┼─────────────────┤
+│    R²     │   0.752694  │   0.802889  │     +6.67%      │   Excelente     │
+├───────────┼─────────────┼─────────────┼─────────────────┼─────────────────┤
+│   RMSE    │   0.460201  │   0.400090  │    -13.06%      │   Muito Bom     │
+├───────────┼─────────────┼─────────────┼─────────────────┼─────────────────┤
+│    MAE    │   0.294201  │   0.252985  │    -14.01%      │   Muito Bom     │
+└────────────────────────────────────────────────────────────────────────────┘
+
+Fonte: Elaboração própria (2025)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+
+LEGENDA:
+• R²: Coeficiente de Determinação - mede a proporção da variância explicada
+• RMSE: Root Mean Squared Error - erro médio quadrático
+• MAE: Mean Absolute Error - erro médio absoluto
+• Valores estão na escala log(charges)
+
+
+INTERPRETAÇÃO DOS RESULTADOS:
+
+1. R² (Coeficiente de Determinação)
+   - Treino: 0.7527 (75.27% da variância explicada)
+   - Teste: 0.8029 (80.29% da variância explicada)
+   - O modelo apresenta EXCELENTE capacidade preditiva
+   - Melhora de 6.67% no teste indica ausência de overfitting
+
+2. RMSE (Root Mean Squared Error)
+   - Treino: 0.4602
+   - Teste: 0.4001
+   - Redução de 13.06% indica que o modelo generaliza bem
+   - Quanto menor, melhor (valores na escala logarítmica)
+
+3. MAE (Mean Absolute Error)
+   - Treino: 0.2942
+   - Teste: 0.2530
+   - Redução de 14.01% confirma boa generalização
+   - Erro médio absoluto de aproximadamente 25% na escala log
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+              TABELA 2 - COMPARAÇÃO COM MODELO DA SALA DE AULA
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+┌────────────────────────────────────────────────────────────────────────────┐
+│    Característica     │   Sala de Aula   │  Modelo Modificado  │  Resultado│
+├───────────────────────┼──────────────────┼─────────────────────┼───────────┤
+│ Método de Escala      │   Normalização   │    Padronização     │  Diferente│
+├───────────────────────┼──────────────────┼─────────────────────┼───────────┤
+│ Split Treino/Teste    │     80% / 20%    │      70% / 30%      │  Diferente│
+├───────────────────────┼──────────────────┼─────────────────────┼───────────┤
+│ Random State          │        22        │         22          │    Igual  │
+├───────────────────────┼──────────────────┼─────────────────────┼───────────┤
+│ Transformações Não-   │                  │                     │           │
+│ Lineares              │       SIM        │         NÃO         │  Diferente│
+├───────────────────────┼──────────────────┼─────────────────────┼───────────┤
+│ Termos de Interação   │       SIM        │         NÃO         │  Diferente│
+├───────────────────────┼──────────────────┼─────────────────────┼───────────┤
+│ Dataset data_extra    │       SIM        │         NÃO         │  Diferente│
+├───────────────────────┼──────────────────┼─────────────────────┼───────────┤
+│ Número de Preditores  │      ~20-30      │          8          │  Reduzido │
+├───────────────────────┼──────────────────┼─────────────────────┼───────────┤
+│ R² Teste (aprox.)     │    0.85-0.90     │       0.8029        │  Similar  │
+├───────────────────────┼──────────────────┼─────────────────────┼───────────┤
+│ Complexidade          │       ALTA       │        BAIXA        │  Reduzida │
+├───────────────────────┼──────────────────┼─────────────────────┼───────────┤
+│ Interpretabilidade    │       BAIXA      │        ALTA         │  Melhorada│
+└────────────────────────────────────────────────────────────────────────────┘
+
+Fonte: Elaboração própria (2025)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+                     TABELA 3 - COEFICIENTES DO MODELO
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+┌────────────────────────────────────────────────────────────────────────────┐
+│     Variável       │ Coeficiente │ Erro Padrão │  p-valor  │ Significância│
+├────────────────────┼─────────────┼─────────────┼───────────┼──────────────┤
+│ Intercepto         │    8.8889   │    0.036    │   0.000   │     ***      │
+├────────────────────┼─────────────┼─────────────┼───────────┼──────────────┤
+│ age                │    0.4822   │    0.017    │   0.000   │     ***      │
+├────────────────────┼─────────────┼─────────────┼───────────┼──────────────┤
+│ bmi                │    0.0788   │    0.016    │   0.000   │     ***      │
+├────────────────────┼─────────────┼─────────────┼───────────┼──────────────┤
+│ children           │    0.1252   │    0.014    │   0.000   │     ***      │
+├────────────────────┼─────────────┼─────────────┼───────────┼──────────────┤
+│ sex_male           │   -0.0598   │    0.031    │   0.050   │      *       │
+├────────────────────┼─────────────┼─────────────┼───────────┼──────────────┤
+│ smoker_yes         │    1.5394   │    0.039    │   0.000   │     ***      │
+├────────────────────┼─────────────┼─────────────┼───────────┼──────────────┤
+│ region_northwest   │   -0.0674   │    0.044    │   0.128   │      n.s.    │
+├────────────────────┼─────────────┼─────────────┼───────────┼──────────────┤
+│ region_southeast   │   -0.1459   │    0.045    │   0.001   │     ***      │
+├────────────────────┼─────────────┼─────────────┼───────────┼──────────────┤
+│ region_southwest   │   -0.1289   │    0.042    │   0.002   │      **      │
+└────────────────────────────────────────────────────────────────────────────┘
+
+Nota: *** p<0.001; ** p<0.01; * p<0.05; n.s. = não significativo
+Fonte: Elaboração própria (2025)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+
+PRINCIPAIS ACHADOS:
+
+1. SMOKER_YES é o preditor mais forte (coef = 1.5394, p < 0.001)
+   → Fumantes têm custos de seguro exp(1.5394) ≈ 4.66 vezes maiores
+
+2. AGE tem forte efeito positivo (coef = 0.4822, p < 0.001)
+   → Cada desvio padrão adicional em idade aumenta log(charges) em 0.48
+
+3. REGIÕES Southeast e Southwest têm custos menores
+   → Coeficientes negativos significativos
+
+4. REGION_NORTHWEST não é estatisticamente significativa (p = 0.128)
+   → Poderia ser removida do modelo
+
+5. SEX_MALE tem efeito marginalmente significativo (p = 0.050)
+   → Homens têm custos ligeiramente menores
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+                            OBSERVAÇÕES TÉCNICAS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+DATASET:
+• Total de observações: 1337 (após remoção de 1 duplicata)
+• Conjunto de Treino: 935 observações (70%)
+• Conjunto de Teste: 402 observações (30%)
+• Estratificação: smoker_yes (mantém proporção de fumantes)
+
+PADRONIZAÇÃO:
+• Método: z-score = (x - média) / desvio padrão
+• Aplicado às variáveis: age, bmi, children
+• Média e DP calculados apenas no conjunto de treino
+• Mesma transformação aplicada ao conjunto de teste
+
+MODELO:
+• Família: Gaussiana
+• Função de Ligação: Identity
+• Variável dependente: log(charges)
+• Correção: Heterocedasticidade (HC1)
+• Número de iterações: 3 (convergência rápida)
+
+TESTE DE HETEROCEDASTICIDADE (Breusch-Pagan):
+• Estatística LM: significativa
+• p-valor: < 0.0001
+• Conclusão: Presença de heterocedasticidade
+• Ação: Modelo ajustado com matriz de covariância robusta HC1
+
+QUALIDADE DO AJUSTE:
+• Deviance: 198.02
+• Pearson chi²: 198.0
+• Log-Likelihood: -601.06
+• Pseudo R² (CS): 0.9509
+• Scale parameter: 0.21384
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+COMO USAR ESTAS TABELAS NO WORD:
+
+1. Copie as tabelas acima
+2. Cole no Word usando "Manter apenas texto"
+3. Selecione a tabela e aplique formatação (opcional):
+   - Fonte: Courier New ou Consolas (monoespaçada)
+   - Tamanho: 9-10pt
+   - OU converta para tabela do Word usando "Converter texto em tabela"
+
+ALTERNATIVA:
+Use o arquivo "tabela_indicadores_diagnostico.csv" para importar no Excel
+e depois copiar a tabela formatada para o Word.
+
+================================================================================
